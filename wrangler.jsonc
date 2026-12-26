@@ -1,0 +1,18 @@
+{
+  // Worker 이름은 Cloudflare 대시보드에 있는 기존 이름(finance)과 같아야 해요
+  "name": "finance",
+  "main": "worker.js",
+  "compatibility_date": "2025-03-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gagye-db",
+      "database_id": "c19b9633-c6ab-4a3e-b236-c0d6a618a3e9"
+    }
+  ]
+}
